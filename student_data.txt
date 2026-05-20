@@ -1,0 +1,8 @@
+101 algu 26 bba 76
+102 bob 23 ba 65
+103 cabby 27 mba 87
+104 dravid 21 bca 54
+105 eren 28 mba 67
+106 frog 26 bba 55
+107 flash 24 btech 78
+108 hari 23 bca 65
